@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+  <title>Data File Upload</title>
+  <fields>
+    <field name="file" type="file" label="CSV File" required="true"/>
+    <field name="dropMissing" type="boolean" label="Drop Missing" default="false"/>
+  </fields>
+  <buttons>
+    <button id="upload" label="Upload"/>
+    <button id="export" label="Export"/>
+  </buttons>
+</form>

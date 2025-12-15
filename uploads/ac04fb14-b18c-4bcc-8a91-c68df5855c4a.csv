@@ -1,0 +1,6 @@
+order_id,user_id,product_name,quantity,order_date
+1,101,Laptop,1,2025-01-12
+2,102,Mouse,2,2025-01-15
+1,101,Laptop,1,2025-01-12
+3,,Keyboard,1,2025-01-20
+4,104,,3,2025-01-22

@@ -1,0 +1,3 @@
+OrderID,OrderDate,ItemCategory,ItemName,LocationCode,PinCode,CityName
+ORD001,2025-02-10,Electronics,Laptop,BLR,1001,BLR
+ORD002,2025-02-10,Groceries,Rice Bag,BLR,1002,BLR

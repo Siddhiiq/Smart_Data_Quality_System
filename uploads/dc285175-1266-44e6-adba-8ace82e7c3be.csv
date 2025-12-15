@@ -1,0 +1,6 @@
+agent_id,agent_name,phone,vehicle_type
+301,Arun Kumar,9876543210,Two-Wheeler
+302,Meena Devi,9876501234,Cycle
+301,Arun Kumar,9876543210,Two-Wheeler
+303,,9876505555,Car
+304,Ravi Shankar,,Two-Wheeler

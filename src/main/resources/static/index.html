@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Data Quality - Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Smart Data Quality</h1>
+        <p class="subtitle">Upload → Validate → Inspect → Export</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Upload Section -->
+        <section class="card">
+            <h2>Upload File</h2>
+            <input type="file" id="fileInput" />
+            <button class="btn primary" onclick="uploadFile()">Upload</button>
+            <div id="uploadResult" class="result"></div>
+        </section>
+
+        <!-- Validation Section -->
+        <section class="card">
+            <h2>Validate File</h2>
+            <input type="text" id="validateFileId" placeholder="File ID (UUID)" />
+            <button class="btn warning" onclick="validateFile()">Validate</button>
+            <div id="validateResult" class="result"></div>
+        </section>
+
+        <!-- Rows Section -->
+        <section class="card">
+            <h2>View Rows</h2>
+            <input type="text" id="rowsFileId" placeholder="File ID (UUID)" />
+            <button class="btn info" onclick="fetchRows()">Get Rows</button>
+            <div id="rowsResult" class="result table-container"></div>
+        </section>
+
+        <!-- Export Section -->
+        <section class="card">
+            <h2>Export CSV</h2>
+            <input type="text" id="exportFileId" placeholder="File ID (UUID)" />
+            <button class="btn success" onclick="exportCsv()">Download CSV</button>
+        </section>
+
+        <!-- Delete Section -->
+        <section class="card delete-card">
+            <h2>Delete File</h2>
+            <input type="text" id="deleteFileId" placeholder="File ID (UUID)" />
+            <button class="btn danger" onclick="deleteFile()">Delete</button>
+            <div id="deleteResult" class="result"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
